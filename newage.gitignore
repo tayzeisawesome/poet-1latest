@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pt
+*.safetensors
+story_data.txt
+story_tokenizer.json
