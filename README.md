@@ -14,7 +14,7 @@ Poet-1 is an ultra-lightweight narrative language model developed under **AIBuil
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com
+git clone https://github.com/tayzeisawesome/poet-1latest 
 cd poet-1
 pip install -r requirements.txt
 ```
